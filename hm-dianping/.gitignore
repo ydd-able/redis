@@ -1,0 +1,44 @@
+# IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+build/
+
+# 日志
+logs/
+*.log
+*.log.*
+
+# 本地配置（非常重要，避免提交本地数据库、redis 地址密码）
+application-local.yml
+application-local.properties
+*.env
+
+# 打包产物
+*.jar
+*.war
+
+# Docker
+.dockerignore
+
+# OS 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.bak
